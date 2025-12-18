@@ -91,7 +91,19 @@ func main() {
 
 	// timeExample()
 
-	random()
+	// random()
+
+	// numberParsing()
+
+	// urlParsing()
+
+	// readingFiles()
+
+	// writingFiles()
+
+	// lineFilters()
+
+	filePaths()
 }
 
 func printEndLine() {
